@@ -49,6 +49,32 @@ Install django and mysqlclient:
 ## Create Django Project 
 I created the Django project in my virtual env directiory lookee_env... Not sure if that is the best place for it but we can figure that out later.
 `$ cd lookee_env` <br>
-`$ 
+`$ django-admin.py startproject lookee .` Don't forget the period!
 
+## Configure Database Settings 
+Open your settings.py file in a text editor 
+
+Find an area of text that looks like the following: 
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    }
+}
+```
+
+You will need to add the following to with your database info
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'myproject',
+        'USER': 'myprojectuser',
+        'PASSWORD': 'password',
+        'HOST': 'localhost',
+        'PORT': '',
+    }
+}
+```
 
