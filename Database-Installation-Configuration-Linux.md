@@ -6,11 +6,19 @@ $ apt-get install mysql-server libmysqlclient-dev
 
 You should be prompted to provide a password... Don't forget it!
 
-Run through the security script... just hit no for everything
+Run through the security script... Just hit no for everything for right now... 
 `$ mysql_secure_installation`
 
 ## Create the Database 
 `$ mysql -u root -p`
+```
+mysql> CREATE DATABASE myproject CHARACTER SET UTF8;
+mysql> CREATE USER myprojectuser@localhost IDENTIFIED BY 'password';
+mysql> GRANT ALL PRIVILEGES ON myproject.* TO mypoujrectuser@localhost;
+mysql> FLUSH PRIVILEGES; 
+mysql> exit
+```
+
 ## Configure Database Settings 
 Open your settings.py file in a text editor 
 
