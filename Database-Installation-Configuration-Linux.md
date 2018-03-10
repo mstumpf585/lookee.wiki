@@ -10,8 +10,8 @@ Run through the security script... Just hit no for everything for right now...
 `$ mysql_secure_installation`
 
 ## Create the Database 
-`$ mysql -u root -p`
 ```
+$ mysql -u root -p
 mysql> CREATE DATABASE myproject CHARACTER SET UTF8;
 mysql> CREATE USER myprojectuser@localhost IDENTIFIED BY 'password';
 mysql> GRANT ALL PRIVILEGES ON myproject.* TO mypoujrectuser@localhost;
