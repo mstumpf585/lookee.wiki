@@ -60,5 +60,6 @@ Now run the server!
 `$ python manage.py runserver 127.0.0.1:8000`
 
 Source: <br>
+https://www.howtoforge.com/tutorial/how-to-install-django-on-ubuntu/ <br>
 https://realpython.com/learn/start-django/#database-settings_3 <br>
 https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04
