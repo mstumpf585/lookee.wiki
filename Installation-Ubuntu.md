@@ -53,7 +53,7 @@ If you have not set up a MySQL db yet please follow one of the wiki below based 
 Once your database is up and running and you edited the fields in settings.py install the dependencies for lookee <br>
 `$ pip install -r requirements.txt` <br>
 
-If you havn't already create a super user
+If you havn't already, create a super user
 `$ python manage.py createsuperuser`
 
 Now run the server!
