@@ -43,7 +43,7 @@ Activate the virtual environment: <br>
 The prompt should now be: <br>
 `(lookee_env)user@host:~/lookee_env$`<br>
 
-Install django and mysqlclient:
+Install django and mysqlclient: <br>
 `$ pip install django mysqlclient`
 
 ## Create Django Project 
