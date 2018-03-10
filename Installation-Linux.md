@@ -53,4 +53,6 @@ I created the Django project in my virtual env directiory lookee_env... Not sure
 
 
 Soruces: <br>
-https://www.howtoforge.com/tutorial/how-to-install-django-on-ubuntu/
+https://www.howtoforge.com/tutorial/how-to-install-django-on-ubuntu/ <br>
+https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04 <br>
+
