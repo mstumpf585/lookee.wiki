@@ -52,4 +52,5 @@ I created the Django project in my virtual env directiory lookee_env... Not sure
 `$ django-admin.py startproject lookee .` Don't forget the period!
 
 
-
+Soruces: <br>
+https://www.howtoforge.com/tutorial/how-to-install-django-on-ubuntu/
