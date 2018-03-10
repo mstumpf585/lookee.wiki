@@ -43,17 +43,9 @@ Activate the virtual environment: <br>
 The prompt should now be: <br>
 `(lookee_env)user@host:~/lookee_env$`<br>
 
-Install django and mysqlclient: <br>
-`$ pip install django mysqlclient`
+Clone lookee:
+`$ git clone https://github.com/mstumpf585/lookee.git`
 
-## Create Django Project 
-I created the Django project in my virtual env directiory lookee_env... Not sure if that is the best place for it but we can figure that out later. <br>
-`$ cd lookee_env` <br>
-`$ django-admin.py startproject lookee .` <br>
-Don't forget the period!
-
-
-Soruces: <br>
-https://www.howtoforge.com/tutorial/how-to-install-django-on-ubuntu/ <br>
-https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04 <br>
+If you have not set up a MySQL db yet please follow one of the wiki below based on your operating system 
+[MySQL Ubuntu](https://github.com/mstumpf585/lookee/wiki/Database-Installation-Configuration-Linux)
 
