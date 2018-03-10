@@ -43,6 +43,7 @@ Activate the virtual environment: <br>
 The prompt should now be: <br>
 `(lookee_env)user@host:~/lookee_env$`<br>
 
+## Setup lookee and Run the APP
 Clone lookee:
 `$ git clone https://github.com/mstumpf585/lookee.git`
 
