@@ -47,7 +47,7 @@ Install django and mysqlclient: <br>
 `$ pip install django mysqlclient`
 
 ## Create Django Project 
-I created the Django project in my virtual env directiory lookee_env... Not sure if that is the best place for it but we can figure that out later.
+I created the Django project in my virtual env directiory lookee_env... Not sure if that is the best place for it but we can figure that out later. <br>
 `$ cd lookee_env` <br>
 `$ django-admin.py startproject lookee .` Don't forget the period!
 
