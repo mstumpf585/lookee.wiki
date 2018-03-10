@@ -11,7 +11,7 @@ If the version is 2.x follow the steps below, else skip this part.
 ### Transition from python 2 to 3 
 
 `$ update-alternatives --remove python /usr/bin/python2` <br>
-`$ update-alternatives --intsll /usr/bin/python python /usr/bin/python3`
+`$ update-alternatives --intall /usr/bin/python python /usr/bin/python3`
 
 Verify the default python is 3 
 
