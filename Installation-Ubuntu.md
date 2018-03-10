@@ -47,7 +47,7 @@ The prompt should now be: <br>
 Clone lookee:
 `$ git clone https://github.com/mstumpf585/lookee.git`
 
-If you have not set up a MySQL db yet please follow one of the wiki below based on your operating system: <br> 
+If you have not set up a MySQL db yet please follow one of the wikis below based on your operating system: <br> 
 [MySQL Ubuntu](https://github.com/mstumpf585/lookee/wiki/Database-Installation-Configuration-Linux)
 
 Once your database is up and running and you edited the fields in settings.py install the dependencies for lookee <br>
@@ -59,3 +59,6 @@ If you havn't already, create a super user
 Now run the server!
 `$ python manage.py runserver 127.0.0.1:8000`
 
+Source: <br>
+https://realpython.com/learn/start-django/#database-settings_3 <br>
+https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04
