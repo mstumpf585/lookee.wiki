@@ -46,6 +46,6 @@ The prompt should now be: <br>
 Clone lookee:
 `$ git clone https://github.com/mstumpf585/lookee.git`
 
-If you have not set up a MySQL db yet please follow one of the wiki below based on your operating system 
+If you have not set up a MySQL db yet please follow one of the wiki below based on your operating system: <br> 
 [MySQL Ubuntu](https://github.com/mstumpf585/lookee/wiki/Database-Installation-Configuration-Linux)
 
