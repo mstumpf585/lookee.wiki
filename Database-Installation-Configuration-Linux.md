@@ -6,7 +6,7 @@ $ apt-get install mysql-server libmysqlclient-dev
 
 You should be prompted to provide a password... Don't forget it!
 
-Run through the security script... Just hit no for everything for right now... 
+Run through the security script... Just hit no for everything for right now... <br>
 `$ mysql_secure_installation`
 
 ## Create the Database 
